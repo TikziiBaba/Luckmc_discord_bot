@@ -1,0 +1,15 @@
+
+.env
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+*.venv/
+env/
+.vscode/
+.idea/
